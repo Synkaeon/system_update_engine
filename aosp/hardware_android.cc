@@ -234,8 +234,7 @@ int64_t HardwareAndroid::GetBuildTimestamp() const {
 // Returns true if the device runs an userdebug build, and explicitly allows OTA
 // downgrade.
 bool HardwareAndroid::AllowDowngrade() const {
-  return GetBoolProperty("ro.ota.allow_downgrade", false) &&
-         GetProperty("ro.build.type", "") != "user";
+  return true;
 }
 
 void HardwareAndroid::SetWarmReset(bool warm_reset) {
